@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Selah Co. — Be Still · Modern Women's Christian Apparel</title>
+<meta name="description" content="Selah Co. — minimalist faith-rooted apparel for women. Tees, sweatshirts and hoodies designed to help you be still."/>
+<link rel="icon" href="/assets/mark.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+<div class="ticker">Free U.S. shipping over $75 · New drop: The Stillness Collection</div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="/" aria-label="Selah Co. home"><img class="logo" src="/assets/logo.svg" alt="Selah Co."/></a>
+    <nav class="nav-links">
+      <a href="#shop" data-cat="all">Shop All</a>
+      <a href="#shop" data-cat="tees">Tees</a>
+      <a href="#shop" data-cat="sweatshirts">Sweatshirts</a>
+      <a href="#shop" data-cat="hoodies">Hoodies</a>
+      <a href="#story">Our Story</a>
+    </nav>
+    <div class="nav-right">
+      <a class="icon-btn" href="/admin" title="Admin login">Admin</a>
+      <button class="icon-btn" id="openCart">Cart<span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Psalm 46:10 · Be Still</div>
+      <h1>Faith you can<br/>wear softly.</h1>
+      <p class="lead">Minimalist, elevated apparel for the woman rooted in quiet confidence. Designed to be lived in — and to point others to grace.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="#shop" class="btn">Shop the collection</a>
+        <a href="#story" class="btn ghost">Our story</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="mark" src="/assets/mark.svg" alt=""/>
+    </div>
+  </div>
+</section>
+
+<div class="values">
+  <div class="wrap">
+    <span>Premium heavyweight cotton</span>
+    <span>Ethically printed</span>
+    <span>Scripture-rooted design</span>
+    <span>Made for everyday</span>
+  </div>
+</div>
+
+<!-- Shop -->
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The Collection</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">All</button>
+        <button class="chip" data-cat="tees">Tees</button>
+        <button class="chip" data-cat="sweatshirts">Sweatshirts</button>
+        <button class="chip" data-cat="hoodies">Hoodies</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"><div class="empty">Loading the collection…</div></div>
+  </div>
+</section>
+
+<!-- Editorial band -->
+<section class="band" id="story">
+  <div class="wrap">
+    <h2>“Be still, and know that I am God.”</h2>
+    <p>Selah is the Hebrew word that asks us to pause — to breathe and reflect. Every piece we make is an invitation to slow down and rest in something greater.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="col">
+        <img class="foot-logo" src="/assets/logo.svg" alt="Selah Co."/>
+        <p class="muted" style="font-size:14px;max-width:300px">Modern women's Christian apparel. Made to help you be still and be known.</p>
+        <form class="news" onsubmit="event.preventDefault();window.toast&&toast('Thanks for subscribing ✦')">
+          <input type="email" placeholder="Email for early drops" required/>
+          <button class="btn" type="submit">Join</button>
+        </form>
+      </div>
+      <div class="col"><h4>Shop</h4><a href="#shop">Tees</a><a href="#shop">Sweatshirts</a><a href="#shop">Hoodies</a><a href="#shop">New Arrivals</a></div>
+      <div class="col"><h4>Company</h4><a href="#story">Our Story</a><a href="#">Sizing</a><a href="#">Shipping</a><a href="/admin">Admin Login</a></div>
+      <div class="col"><h4>Stay Connected</h4><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">Contact</a></div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span id="yr"></span> Selah Co. All rights reserved.</span>
+      <span>Be still · Psalm 46:10</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h3>Your Cart</h3>
+    <button class="icon-btn" id="closeCart">Close ✕</button>
+  </div>
+  <div class="drawer-body" id="cartBody"><div class="cart-empty">Your cart is empty.</div></div>
+  <div class="drawer-foot">
+    <div class="tot"><span>Subtotal</span><span class="serif" id="subtotal">$0.00</span></div>
+    <p class="muted" style="font-size:12.5px">Shipping & taxes calculated at checkout.</p>
+    <div id="paypal-button-container"></div>
+    <p class="muted" id="ppNote" style="font-size:12px;margin-top:8px;text-align:center"></p>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
